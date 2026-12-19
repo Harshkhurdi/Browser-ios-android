@@ -1,0 +1,6 @@
+{
+  "name": "Prism Slash — iOS 18 Browser & Design Lab",
+  "description": "High-craft, ultra-minimalist iOS 18 browser UI prototype and interactive mobile design lab for Prism Slash with Dynamic Island Live Activity, one-handed bar switching, ambient audio, and SwiftUI spec export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

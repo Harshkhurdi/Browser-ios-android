@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg-velo-monolith" x1="32" y1="0" x2="32" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1C23"/>
+      <stop offset="100%" stop-color="#0D0E13"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#bg-velo-monolith)" stroke="rgba(255,255,255,0.14)" stroke-width="1.25"/>
+  <path d="M17 17L32 47L24 47L13 25L17 17Z" fill="rgba(244,244,246,0.16)" stroke="#A1A1AA" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M47 17L51 25L36.5 47L27.5 47L47 17Z" fill="#F4F4F6"/>
+  <path d="M27.5 47L32 39.5L36.5 47H27.5Z" fill="#0B0C10" fill-opacity="0.24"/>
+</svg>

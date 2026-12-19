@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg-pure-aperture" x1="32" y1="0" x2="32" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1C23"/>
+      <stop offset="100%" stop-color="#0D0E13"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#bg-pure-aperture)" stroke="rgba(255,255,255,0.14)" stroke-width="1.25"/>
+  <circle cx="32" cy="32" r="19" stroke="#A1A1AA" stroke-width="1.4" stroke-opacity="0.55"/>
+  <path d="M32 13A19 19 0 0 1 49.5 24.5L38 24.5A8 8 0 0 0 32 24V13Z" fill="#F4F4F6"/>
+  <path d="M51 32A19 19 0 0 1 39.5 49.5L39.5 38A8 8 0 0 0 40 32H51Z" fill="#F4F4F6" fill-opacity="0.72"/>
+  <path d="M32 51A19 19 0 0 1 14.5 39.5L26 39.5A8 8 0 0 0 32 40V51Z" fill="#F4F4F6"/>
+  <path d="M13 32A19 19 0 0 1 24.5 14.5L24.5 26A8 8 0 0 0 24 32H13Z" fill="#F4F4F6" fill-opacity="0.72"/>
+  <circle cx="32" cy="32" r="4.5" stroke="#F4F4F6" stroke-width="2"/>
+</svg>
